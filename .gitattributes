@@ -1,0 +1,13 @@
+# 对所有文件启用自动换行符转换
+* text=auto
+
+# 或者针对特定文件类型设置
+*.html text
+*.css text
+*.js text
+*.md text
+
+# 对二进制文件明确禁用转换
+*.png binary
+*.jpg binary
+*.gif binary
